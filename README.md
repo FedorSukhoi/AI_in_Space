@@ -1,0 +1,1 @@
+This project is a part of my work for impakter. The finished article 'Data Centres in Space: Can They Solve AI’s Sustainability Problem?' was featured on Jisc Digital Sustainability Newsletter and is available at https://impakter.com/data-centres-in-space-can-they-solve-ais-sustainability-problem/
